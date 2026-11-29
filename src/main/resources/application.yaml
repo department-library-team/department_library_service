@@ -5,6 +5,15 @@ spring:
     url: jdbc:postgresql://localhost:5432/library_db
     username: library_user
     password: library_password
-    jpa:
-      hibernate:
-        ddl-auto: validate
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+app:
+  storage:
+    materials-dir: storage/materials
